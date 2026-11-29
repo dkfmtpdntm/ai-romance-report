@@ -1,0 +1,31 @@
+table,model,variable,estimate_type,estimate,se,sig
+3,AI images,Female,eb,.709,.127,**
+3,AI images,Age,eb,.967,.005,**
+3,AI images,Relationship status,eb,1.33,.131,*
+3,AI images,Religious attendance,eb,1.21,.040,**
+3,AI images,Sexual orientation,eb,1.00,.043,
+3,AI images,Social media use (daily),eb,1.003,.001,**
+3,AI images,AI attitudes,eb,1.29,.028,**
+3,AI images,Education,eb,.971,.044,
+3,AI chatting,Female,eb,.687,.111,**
+3,AI chatting,Age,eb,.969,.004,**
+3,AI chatting,Relationship status,eb,1.29,.114,*
+3,AI chatting,Religious attendance,eb,1.18,.035,**
+3,AI chatting,Sexual orientation,eb,.887,.036,**
+3,AI chatting,Social media use (daily),eb,1.004,.001,**
+3,AI chatting,AI attitudes,eb,1.22,.024,**
+3,AI chatting,Education,eb,1.01,.038,
+3,AI pornography,Female,eb,.341,.134,**
+3,AI pornography,Age,eb,.968,.005,**
+3,AI pornography,Relationship status,eb,1.19,.130,
+3,AI pornography,Religious attendance,eb,.972,.041,
+3,AI pornography,Sexual orientation,eb,.886,.041,**
+3,AI pornography,Social media use (daily),eb,1.004,.001,**
+3,AI pornography,AI attitudes,eb,1.25,.028,**
+3,AI pornography,Education,eb,.967,.044,
+4,Depression,AI images,beta,.035,.051,
+4,Depression,AI chatting,beta,.056,.044,**
+4,Depression,AI pornography,beta,.100,.049,**
+4,Life satisfaction,AI images,beta,.041,.047,+
+4,Life satisfaction,AI chatting,beta,.021,.041,
+4,Life satisfaction,AI pornography,beta,.078,.046,**

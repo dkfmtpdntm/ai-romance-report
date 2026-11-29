@@ -1,0 +1,4 @@
+pandas
+matplotlib
+jupyter
+pymupdf  # scripts/verify_willoughby.py 에만 필요

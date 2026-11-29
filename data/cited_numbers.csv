@@ -1,0 +1,12 @@
+number_id,value,unit,meaning_ko,report_section,source,checked_against_original
+zeta_runs,20.08,억 회,제타 월간 실행 횟수(2026년 7월 추정),1. 들어가며,머니투데이 2026.8.21 (와이즈앱·리테일 집계),no
+chatgpt_runs,18.17,억 회,챗GPT 월간 실행 횟수(같은 기사),1. 들어가며,머니투데이 2026.8.21 (와이즈앱·리테일 집계),no
+ss_regular,15,%,연애 중인 미국 18~30세 중 연애형 AI 챗봇과 정기적으로 대화,2. 본문,Willoughby et al. (2026) Secret Soulmates,no
+ss_easier,68,%,그중 사람보다 AI에게 감정을 털어놓기가 편하다,2. 본문,Willoughby et al. (2026) Secret Soulmates,no
+ss_n,2431,명,Secret Soulmates 응답자(연애 중인 미국 18~30세),각주 5,Willoughby et al. (2026) Secret Soulmates,no
+ss_wish,50,%,이용자 중 애인이 AI처럼 행동해 주길 바람,각주 5,Willoughby et al. (2026) Secret Soulmates,no
+ss_secret,69,%,이용자 중 애인이 AI 이용 사실을 몰랐으면 함,각주 5,Willoughby et al. (2026) Secret Soulmates,no
+pew_n,1458,명,Pew 조사 응답자(미국 13~17세),4. 본문,Pew Research Center (2026.2.24) How Teens Use and View AI,no
+pew_casual,16,%,챗봇과 가벼운 대화를 해 봄,4. 본문,Pew Research Center (2026.2.24) How Teens Use and View AI,no
+pew_support,12,%,정서적 지지나 조언을 구하는 대화를 해 봄,4. 본문,Pew Research Center (2026.2.24) How Teens Use and View AI,no
+desb_overall,3.9,%,독일 성인 중 섹스돌·섹스로봇 사용 경험,2. 본문,Desbuleux et al. (2025) Journal of Behavioral Addictions 14(2),no

@@ -1,0 +1,16 @@
+item_id,item_en,item_ko,response,full,male,female,stat_sex,p_sex,effect_sex,age_18_30,age_31plus,stat_age,p_age,effect_age
+T2_img_arousal,I view AI images for sexual arousal,성적 흥분 때문에 AI 이미지를 봄,Agree,13.2,18.3,8.5,80.69,<.001,.206,14.4,11.6,14.55,.012,.086
+T2_img_prefer,I prefer AI images over images of real people,실제 사람보다 AI 이미지가 좋음,Agree,13.1,16.7,9.9,38.70,<.001,.142,13.8,12.1,9.39,.094,.069
+T2_chat_arousal,I chat with AI programs for sexual arousal,성적 흥분 때문에 AI와 대화함,Agree,23.0,30.2,16.5,32.92,<.001,.203,23.2,22.5,7.07,.216,.093
+T2_rather_ai,I would rather communicate with an AI based program than engage with a real person in a relationship,사람과 연애하느니 AI와 소통하겠음,Agree,21.1,25.8,17.5,21.42,<.001,.164,21.5,20.3,13.79,.017,.129
+T2_easier,AI programs are easier to talk to than real people,AI가 사람보다 대화하기 쉬움,Agree,42.3,49.0,36.2,20.36,.001,.158,42.2,42.4,10.04,.074,.110
+T2_understand,AI programs understand me better than real people,AI가 사람보다 나를 더 잘 이해함,Agree,30.7,35.6,26.6,27.29,<.001,.184,29.6,33.2,3.38,.642,.064
+T2_listener,AI programs are better listeners than real people,AI가 사람보다 내 말을 더 잘 들어줌,Agree,43.3,47.8,39.2,7.65,.177,.098,42.5,45.2,9.91,.078,.110
+T2_sexconv,How often do you use AI apps or programs to have sexual conversations?,AI와 성적인 대화를 하는 빈도,Less than once per year,57.5,49.0,66.0,4.20,<.001,.292,57.2,58.3,.239,.406,.018
+T2_sexconv,How often do you use AI apps or programs to have sexual conversations?,AI와 성적인 대화를 하는 빈도,1-2 times per year,13.3,14.9,11.2,,,,13.7,12.4,,,
+T2_sexconv,How often do you use AI apps or programs to have sexual conversations?,AI와 성적인 대화를 하는 빈도,1-2 times per month,12.9,17.1,9.0,,,,13.7,11.3,,,
+T2_sexconv,How often do you use AI apps or programs to have sexual conversations?,AI와 성적인 대화를 하는 빈도,1-2 times per week or more,16.3,19.0,13.8,,,,15.5,18.0,,,
+T2_min_img,Minutes per week viewing AI generated images or pictures,주당 AI 이미지 시청 시간(분),Mean,31.5,37.60,25.79,4.75,<.001,.221,34.25,27.95,2.53,.006,.118
+T2_min_img,Minutes per week viewing AI generated images or pictures,주당 AI 이미지 시청 시간(분),SD,53.6,57.28,49.32,,,,56.61,49.29,,,
+T2_min_chat,Minutes per week chatting with AI program that simulate romantic partners,주당 연애형 AI 대화 시간(분),Mean,50.7,58.94,42.42,3.29,<.001,.233,51.29,49.54,.326,.372,.024
+T2_min_chat,Minutes per week chatting with AI program that simulate romantic partners,주당 연애형 AI 대화 시간(분),SD,71.82,74.64,66.91,,,,73.75,67.65,,,
