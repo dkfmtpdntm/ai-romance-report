@@ -1,7 +1,7 @@
 survey_id,survey,country,source_type,question_ko,question_kind,split,group_a,pct_a,group_b,pct_b,source,checked_against_original
 W25,Willoughby et al. (2025),미국,학술,연인처럼 대화하는 AI를 써 봤다,연애,성별,남성,21.4,여성,16.4,data/willoughby2025_table1.csv (T1_chat),yes
-S06,Censuswide (아일랜드 성인 1001명),아일랜드,언론,AI와의 연애 관계,연애,성별,남성,13,여성,7,10주차 언론 조사 모음표 ai_romance_by_group.csv (S06),no
-S09,Talker Research,미국,언론,AI와의 플러팅,연애,성별,남성,15,여성,8,10주차 언론 조사 모음표 ai_romance_by_group.csv (S09),no
-D26,Döring et al. (2026),독일,학술,AI와 성적인 대화를 해 봤다,성적,성별,남성,20.5,여성,7.7,Döring et al. (2026) Archives of Sexual Behavior,no
-B25,Desbuleux et al. (2025),독일,학술,실물 섹스돌·섹스로봇을 써 봤다,성적,성별,남성,6.5,여성,1.4,Desbuleux et al. (2025) Journal of Behavioral Addictions 14(2),no
-D26,Döring et al. (2026),독일,학술,AI와 성적인 대화를 해 봤다,성적,연령,18~39세,33.6,40~59세,5.9,Döring et al. (2026) Archives of Sexual Behavior,no
+S06,Censuswide (아일랜드 성인 1001명),아일랜드,언론,AI와의 연애 관계,연애,성별,남성,13,여성,7,10주차 언론 조사 모음표 ai_romance_by_group.csv (S06),yes
+S09,Talker Research,미국,언론,AI와의 플러팅,연애,성별,남성,15,여성,8,10주차 언론 조사 모음표 ai_romance_by_group.csv (S09),yes
+D26,Döring et al. (2026),독일,학술,AI와 성적인 대화를 해 봤다,성적,성별,남성,20.5,여성,7.7,Döring et al. (2026) Archives of Sexual Behavior,yes
+B25,Desbuleux et al. (2025),독일,학술,실물 섹스돌·섹스로봇을 써 봤다,성적,성별,남성,6.5,여성,1.4,Desbuleux et al. (2025) Journal of Behavioral Addictions 14(2),yes
+D26,Döring et al. (2026),독일,학술,AI와 성적인 대화를 해 봤다,성적,연령,18~39세,33.6,40~59세,5.9,Döring et al. (2026) Archives of Sexual Behavior,yes
