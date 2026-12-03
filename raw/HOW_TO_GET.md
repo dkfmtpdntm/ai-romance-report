@@ -13,8 +13,10 @@
 
 ## 2. KISDI 한국미디어패널조사
 
-- 정보통신정책연구원 (2026). KISDI STAT Report 26-04.
-- 받는 방법: KISDI 누리집(kisdi.re.kr)에서 'STAT Report 26-04' 검색
+- 오주현 (2026.4.15). AI 포용 관점에서 본 생성형 인공지능(AI) 이용 격차: 인지, 이용, 활용. KISDI STAT Report 26-04, 1–8쪽. 정보통신정책연구원.
+- 받는 방법: KISDI 누리집 → KISDI 발간물 → 정기간행물 → KISDI STAT Report 목록에서 위 제목을 연다([상세 페이지](https://www.kisdi.re.kr/report/view.do?key=m2101113025790&masterId=4333447&arrMasterId=4333447&artId=1938416)). '미리보기'나 '다운로드'를 누르면 보안문자를 입력해야 PDF가 열린다.
+- 이용 조건: 공공누리 제4유형(출처표시, 상업적 이용금지, 변경금지). 그래서 PDF는 이 저장소에 다시 올리지 않았다.
+- 재확인: 2026.12.03 상세 페이지에서 권호·저자·발행일 확인
 - 쓴 부분: 그림 7(생성형 AI 주 이용 목적, 2024·2025), 그림 9(2025 연령별)
 - 옮긴 파일: `data/kisdi_mediapanel_ai_purpose.csv`
 
@@ -42,7 +44,8 @@
 ## 6. Pew Research Center (2026)
 
 - Pew Research Center (2026.2.24). How Teens Use and View AI.
-- 받는 방법: pewresearch.org에서 제목 검색
+- 받는 방법: https://www.pewresearch.org/internet/2026/02/24/how-teens-use-and-view-ai/ (응답자 수는 같은 날짜의 Methodology 페이지)
+- 재확인: 2026.12.03 본문에서 16%·12%, 방법론에서 1,458명 확인
 - 쓴 부분: 응답자 1,458명, 가벼운 대화 16%, 정서적 지지 12%
 - 옮긴 파일: `data/cited_numbers.csv` (pew_*)
 
