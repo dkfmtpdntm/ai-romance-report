@@ -37,7 +37,8 @@
 ## 5. Secret Soulmates (2026)
 
 - Willoughby, B. J., Carroll, J. S., Toscano, M., Hakala, R., & Morris, K. (2026). Wheatley Institute & Institute for Family Studies.
-- 받는 방법: https://wheatley.byu.edu/secret-soulmates-ai-romantic-companions-and-real-life-relationships
+- 받는 방법: https://wheatley.byu.edu/secret-soulmates-ai-romantic-companions-and-real-life-relationships 에서 'Read the full report'를 눌러 PDF(33쪽)를 받는다.
+- 재확인: 2026.12.03 전체 보고서 PDF에서 5~6쪽(요약), 13쪽(표본 2,431명), 15쪽(15%, 34%) 확인
 - 쓴 부분: 15%, 68%, 2,431명, 50%, 69%
 - 옮긴 파일: `data/cited_numbers.csv` (ss_*)
 
